@@ -1,0 +1,1 @@
+Mini Project dari RevoU, saya membuat website dengan memperkenalkan identitas salah satu merek jam tangan maupun jam dinding, dengan menambahkan foto seperti banner dan foto kota serta menjelaskan visi misi dari sebuah brand tersebut
