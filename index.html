@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">SEIKO</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Our Profile</a>
+        <a href="#message">Message Us</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h2 id="welcomeText">Hi, Welcome To Seiko Official Website</h2>
+      <p>
+        Discover timeless design and advanced watch technology crafted for
+        precision and elegance.
+      </p>
+    </section>
+
+    <section class="hq">
+      <h3>Our Headquarter</h3>
+      <div class="hq-container">
+        <div class="city">
+          <div class="circle tokyo"></div>
+          <p>Tokyo</p>
+        </div>
+
+        <div class="city">
+          <div class="circle london"></div>
+          <p>London</p>
+        </div>
+
+        <div class="city">
+          <div class="circle newyork"></div>
+          <p>New York</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="message" id="message">
+      <form id="contactForm">
+        <h3>Contact Seiko</h3>
+
+        <label>Full Name:</label>
+        <input type="text" id="nama" /><br />
+
+        <label>Date of Birth:</label>
+        <input type="date" id="tgl" /><br />
+
+        <label>Jenis Kelamin:</label>
+
+        <div class="gender-group">
+          <label class="gender-option">
+            <input type="radio" name="jk" value="Laki-Laki" checked />
+            <span>Laki-Laki</span>
+          </label>
+
+          <label class="gender-option">
+            <input type="radio" name="jk" value="Perempuan" />
+            <span>Perempuan</span>
+          </label>
+        </div>
+
+        <label>Message:</label><br />
+        <textarea id="pesan"></textarea><br />
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <div class="result" id="resultBox">
+        <p><b>Current time:</b> -</p>
+        <p><b>Name:</b> -</p>
+        <p><b>Date of Birth:</b> -</p>
+        <p><b>Gender:</b> -</p>
+        <p><b>Message:</b> -</p>
+      </div>
+    </section>
+
+    <footer>© 2026 Febrian Dwi Firmansyah</footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
