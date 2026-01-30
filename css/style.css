@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  scroll-behavior: smooth;
+  background: white;
+  color: black;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 2px solid black;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  border: 1px solid black;
+  padding: 6px 16px;
+  text-decoration: none;
+  color: black;
+  margin-left: 10px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: black;
+  color: white;
+}
+
+.banner {
+  width: 100%;
+  height: 600px;
+  background: url("../image/BANNER.png") no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid black;
+  position: relative;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.banner-text {
+  position: relative;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 50px;
+  border: 2px solid white;
+}
+
+.banner-text h1 {
+  color: white;
+  margin: 0;
+  font-size: 38px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero,
+.about,
+.vision,
+.hq,
+.message {
+  padding: 50px 40px;
+}
+
+.about,
+.vision {
+  border-bottom: 2px solid black;
+}
+
+.about h2,
+.vision h2 {
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hq {
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.hq-container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.city {
+  text-align: center;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border: 2px solid black;
+  border-radius: 50%;
+  margin-bottom: 10px;
+
+  background-size: cover;
+  background-position: center;
+}
+.tokyo {
+  background-image: url("../image/TOKYO.png");
+}
+
+.london {
+  background-image: url("../image/LONDON.png");
+}
+
+.newyork {
+  background-image: url("../image/NEWYORK.png");
+}
+
+.gender-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid black;
+  padding: 10px 20px;
+  cursor: pointer;
+  min-width: 140px;
+  justify-content: center;
+}
+
+.gender-option span {
+  white-space: nowrap;
+}
+
+.gender-option:hover {
+  background: black;
+  color: white;
+}
+
+.message {
+  display: flex;
+  gap: 40px;
+}
+
+form {
+  width: 50%;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  border: 1px solid black;
+  padding: 8px;
+  font-family: inherit;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #333;
+}
+
+.result {
+  width: 50%;
+  border: 1px solid black;
+  padding: 15px;
+  background: #fafafa;
+}
+
+footer {
+  text-align: right;
+  padding: 15px 40px;
+  border-top: 2px solid black;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hq-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .message {
+    flex-direction: column;
+  }
+
+  form,
+  .result {
+    width: 100%;
+  }
+
+  .banner-text h1 {
+    font-size: 26px;
+  }
+}
